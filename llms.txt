@@ -1,0 +1,64 @@
+# DevPulse MCP Client Sandbox & JSON-RPC Tester
+
+> 100% Client-Side Interactive MCP JSON-RPC 2.0 Request Builder, Hosted/Stdio Endpoint Generator & Apify MCP Launcher (18 Live Apify MCPs + 22 uvx Servers)
+
+## Core Interactive Tools (100% Client-Side, CSP connect-src 'none')
+- [Sandbox Home](https://allengoldon.github.io/mcp-client-sandbox-tester/): Interactive JSON-RPC 2.0 builder, multi-client config generator, and 18 live Apify MCP + 22 uvx launcher.
+- [Interactive MCP JSON-RPC 2.0 Request Builder & curl Generator](https://allengoldon.github.io/mcp-client-sandbox-tester/tools/json-rpc-builder/): Build valid initialize, notifications/initialized, tools/list, and tools/call JSON-RPC 2.0 payloads with prefilled schemas for all 22 MCP servers, plus Streamable HTTP curl and stdio pipe commands.
+- [MCP Hosted & uvx Stdio Endpoint Config Generator](https://allengoldon.github.io/mcp-client-sandbox-tester/tools/endpoint-config-generator/): Multi-select from 18 live Apify Hosted MCP servers or 22 zero-clone uvx commands to export .vscode/mcp.json, claude_desktop_config.json, .cursor/mcp.json, Windsurf, and Cline configs.
+- [All 18 Live Apify Hosted MCP Servers & 22 uvx Launcher](https://allengoldon.github.io/mcp-client-sandbox-tester/tools/apify-mcp-launcher/): Search, filter, and launch all 18 live Apify Hosted MCP servers (including newly live OpenFDA, SEC EDGAR, Website Tech Stack, GitHub Adoption & LLM Pricing) and all 22 zero-clone uvx commands.
+- [Protocol & Client Guide](https://allengoldon.github.io/mcp-client-sandbox-tester/about/): VS Code, Claude Desktop, Cursor, Windsurf & Cline schemas.
+- [Zero-Upload Privacy & CSP](https://allengoldon.github.io/mcp-client-sandbox-tester/privacy/): Strict default-src 'none'; connect-src 'none' guarantee.
+- [Production Kits & 15 Live Sites](https://allengoldon.github.io/mcp-client-sandbox-tester/contact/): All 9 live Gumroad packs, PR Gate GitHub Action, and 14 sister suites.
+
+## 18 Live Apify Hosted MCP Servers + 4 uvx-Only Releases (22 Total)
+- #1 API Changelog & Breaking Monitor MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/api-changelog-breaking-monitor` | `uvx --from git+https://github.com/allengoldon/api-changelog-breaking-monitor api-changelog-breaking-monitor --mcp`
+- #2 R&D Topic Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/rd-topic-radar-mcp` | `uvx --from git+https://github.com/allengoldon/rd-topic-radar-mcp rd-topic-radar-mcp --mcp`
+- #3 Global Gov Tender & Procurement Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/global-tender-radar-mcp` | `uvx --from git+https://github.com/allengoldon/global-tender-radar-mcp global-tender-radar-mcp --mcp`
+- #4 AI Site Readiness (llms.txt) & SEO Auditor MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/ai-site-seo-llms-audit-mcp` | `uvx --from git+https://github.com/allengoldon/ai-site-seo-llms-audit-mcp ai-site-seo-llms-audit-mcp --mcp`
+- #5 US Startup Funding (Form D) & 8-K Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/us-startup-funding-radar-mcp` | `uvx --from git+https://github.com/allengoldon/us-startup-funding-radar-mcp us-startup-funding-radar-mcp --mcp`
+- #6 npm & PyPI Supply Chain Health & OSV Intel MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/package-supply-chain-intel-mcp` | `uvx --from git+https://github.com/allengoldon/package-supply-chain-intel-mcp package-supply-chain-intel-mcp --mcp`
+- #7 Hacker News & Show HN Signal Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/hn-signal-radar-mcp` | `uvx --from git+https://github.com/allengoldon/hn-signal-radar-mcp hn-signal-radar-mcp --mcp`
+- #8 OFAC Sanctions & Trade Compliance KYB Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/ofac-sanctions-kyb-radar-mcp` | `uvx --from git+https://github.com/allengoldon/ofac-sanctions-kyb-radar-mcp ofac-sanctions-kyb-radar-mcp --mcp`
+- #9 Domain TLS/SSL, DoH DNS & Security Headers Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/domain-tls-dns-security-mcp` | `uvx --from git+https://github.com/allengoldon/domain-tls-dns-security-mcp domain-tls-dns-security-mcp --mcp`
+- #10 CISA KEV & NIST NVD CVE Security Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/cisa-kev-nvd-radar-mcp` | `uvx --from git+https://github.com/allengoldon/cisa-kev-nvd-radar-mcp cisa-kev-nvd-radar-mcp --mcp`
+- #11 ClinicalTrials.gov v2 & OpenFDA Biotech Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/clinical-trials-biotech-radar-mcp` | `uvx --from git+https://github.com/allengoldon/clinical-trials-biotech-radar-mcp clinical-trials-biotech-radar-mcp --mcp`
+- #12 Podcast RSS & Apple iTunes Intel Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/podcast-rss-intel-mcp` | `uvx --from git+https://github.com/allengoldon/podcast-rss-intel-mcp podcast-rss-intel-mcp --mcp`
+- #13 US Grants.gov & USASpending Federal Funding Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/grants-gov-funding-radar-mcp` | `uvx --from git+https://github.com/allengoldon/grants-gov-funding-radar-mcp grants-gov-funding-radar-mcp --mcp`
+- #14 SEC EDGAR 8-K, 10-K, 13F, Form 4 & XBRL Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/sec-edgar-13f-8k-radar-mcp` | `uvx --from git+https://github.com/allengoldon/sec-edgar-13f-8k-radar-mcp sec-edgar-13f-8k-radar-mcp --mcp`
+- #15 OpenFDA Medical Device Recall, 510(k) & Drug Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/openfda-regulatory-radar-mcp` | `uvx --from git+https://github.com/allengoldon/openfda-regulatory-radar-mcp openfda-regulatory-radar-mcp --mcp`
+- #16 US Federal Register Rulemaking & EO Radar MCP [UVX STDIO READY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/federal-register-rulemaking-radar-mcp` | `uvx --from git+https://github.com/allengoldon/federal-register-rulemaking-radar-mcp federal-register-rulemaking-radar-mcp --mcp`
+- #17 Website Tech Stack, Security Headers (A+-F) & AI Readiness MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/website-tech-stack-headers-mcp` | `uvx --from git+https://github.com/allengoldon/website-tech-stack-headers-mcp website-tech-stack-headers-mcp --mcp`
+- #18 SaaS & AI Statuspage Outage & SLA Radar MCP [UVX STDIO READY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/saas-ai-statuspage-incident-radar-mcp` | `uvx --from git+https://github.com/allengoldon/saas-ai-statuspage-incident-radar-mcp saas-ai-statuspage-incident-radar-mcp --mcp`
+- #19 GitHub, npm, PyPI & deps.dev OSS Adoption Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/github-repo-adoption-health-mcp` | `uvx --from git+https://github.com/allengoldon/github-repo-adoption-health-mcp github-repo-adoption-health-mcp --mcp`
+- #20 LLM API Pricing, Context & FinOps Radar MCP [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/llm-api-pricing-context-radar-mcp` | `uvx --from git+https://github.com/allengoldon/llm-api-pricing-context-radar-mcp llm-api-pricing-context-radar-mcp --mcp`
+- #21 World Bank Macro & ECB FX Market-Sizing Radar MCP [UVX STDIO READY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/worldbank-macro-fx-country-radar-mcp` | `uvx --from git+https://github.com/allengoldon/worldbank-macro-fx-country-radar-mcp worldbank-macro-fx-country-radar-mcp --mcp`
+- #22 Scholarly Papers, Citations & Funder Radar MCP [UVX STDIO READY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/scholarly-openalex-crossref-radar-mcp` | `uvx --from git+https://github.com/allengoldon/scholarly-openalex-crossref-radar-mcp scholarly-openalex-crossref-radar-mcp --mcp`
+
+## 9 Live Gumroad Products & GitHub Action
+- #9 [DevPulse B2B Ops, GEO, DevSecOps & MCP All-Access Bundle](https://havsoul.gumroad.com/l/devpulse-all-access-bundle) ($99 Solo / $149 Agency · LIVE)
+- #13 [n8n B2B Compliance & Intelligence Automation Pack](https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack) ($49 Solo / $99 Team · LIVE)
+- #3 [MCP Server & AI Agent Guardrail Production Starter Kit](https://havsoul.gumroad.com/l/mcp-production-starter-kit) ($29 Starter / $49 Pro · LIVE)
+- #1 [OpsGuard Automation Pack (n8n & Make)](https://havsoul.gumroad.com/l/opsguard-automation-pack) ($29 / $49 / $79 · LIVE)
+- #2 [Local CSV & Invoice Instant Auditor Pro](https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro) ($29 Pro / $79 Team · LIVE)
+- #4 [Web Table & Docs Clipper Pro](https://havsoul.gumroad.com/l/web-table-docs-clipper-pro) ($19 Personal / $49 Team · LIVE)
+- #5 [AI Search GEO/SEO Agency Delivery Kit](https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit) ($29 Solo / $59 Agency · LIVE)
+- #6 [DevSecOps & Vendor KYB Evidence Pack](https://havsoul.gumroad.com/l/devsecops-evidence-pack) ($29 Solo / $59 Team · LIVE)
+- #7 [AI Search (llms.txt) & Schema.org Live Page Auditor Pro](https://havsoul.gumroad.com/l/ai-geo-schema-inspector-pro) ($19 Personal / $49 Team · LIVE)
+- [DevPulse AI-Ready PR Gate (GitHub Action)](https://github.com/allengoldon/devpulse-ai-ready-pr-gate)
+
+## 14 Sister Zero-Upload Web Suites (15 Live Sites Total)
+- [1. DevPulse Tools](https://allengoldon.github.io/devpulse-tools/): E-commerce margin/VAT (EN/JA/DE), CSV/TSV/JSON/Markdown converter, local CSV auditor, Cron/Regex lab & LLM cost calculator.
+- [2. ZeroUpload Micro-Tools Hub](https://allengoldon.github.io/zeroupload-micro-tools/): JSON/CSV/Diff, Cron simulator, Regex extractor, HTML5 Canvas Image/EXIF compressor, PDF 1.4 builder & JWT decoder.
+- [3. MarginLedger Tools](https://allengoldon.github.io/marginledger-tools/): Multilingual (EN/JP/DE/ES) landed cost, import VAT/duty, CBM optimizer, Amazon FBA/Shopify net margin & break-even ROAS.
+- [4. JP & DE Freelance Tax Tools](https://allengoldon.github.io/jp-de-freelance-tools/): Japan Qualified Invoice T-number & Denshi Chobo utilities + German §19 UStG, MwSt, IBAN & XRechnung tools.
+- [5. DevPulse Extension Privacy Hub](https://allengoldon.github.io/devpulse-privacy-pages/): Zero-telemetry Chrome Web Store privacy policies for DevPulse Labs local-first browser extensions.
+- [6. DevPulse GEO Tools](https://allengoldon.github.io/llms-txt-geo-tools/): llms.txt generator & SPA Soft-404 checker, 14 AI crawler robots.txt builder & Schema.org JSON-LD validator.
+- [7. DevPulse MCP Config Studio](https://allengoldon.github.io/mcp-config-studio/): Multi-client MCP Config Generator & JSON Schema Validator for Claude Desktop, Cursor, Windsurf, VS Code & Cline.
+- [8. DevPulse OpenAPI Diff Studio](https://allengoldon.github.io/openapi-diff-studio/): OpenAPI 3.x / Swagger 2.0, JSON Schema & Webhook Payload breaking-change checker with BREAKING-CHANGES.md export.
+- [9. DevPulse JSON Schema & Zod Studio](https://allengoldon.github.io/json-schema-zod-studio/): JSON & YAML to JSON Schema Draft-2020-12, TypeScript, Zod & Pydantic v2 converter + TOON compactness estimator.
+- [10. DevPulse CSP & Security Studio](https://allengoldon.github.io/csp-security-headers-studio/): Interactive CSP builder, HTTP Security Header A+-F grader, RFC 9116 security.txt & 14-bot AI robots.txt studio.
+- [11. DevPulse n8n Auditor Studio](https://allengoldon.github.io/n8n-workflow-json-auditor-studio/): n8n node-graph linter, secret/SSRF scanner, retryOnFail + continueErrorOutput scorer (0-100) & Apify PPE estimator.
+- [12. DevPulse SaaS SLA & Status Studio](https://allengoldon.github.io/saas-sla-statuspage-studio/): 99.0%-99.999% SLA error-budget calculator, MTTR/MTBF postmortem builder & Statuspage/Slack/PagerDuty webhook validator.
+- [13. DevPulse LLM FinOps Studio](https://allengoldon.github.io/llm-pricing-finops-calculator/): 14-model LLM pricing comparator, Prompt Caching & Batch 50% ROI simulator, and 10K-10M RAG TCO CFO brief exporter.
+- [14. DevPulse E-Invoice Studio](https://allengoldon.github.io/eu-de-jp-einvoice-validator-studio/): EN/DE/JA XRechnung 3.0 & Peppol BIS 3.0 EN 16931 auditor, Leitweg-ID & USt-IdNr DE+9 validator, and JP T+13 auditor.

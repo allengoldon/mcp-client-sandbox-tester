@@ -1,0 +1,552 @@
+{
+  "site": {
+    "name": "DevPulse MCP Client Sandbox & JSON-RPC Tester",
+    "short_name": "MCP Sandbox",
+    "tagline": "100% Client-Side Interactive MCP JSON-RPC 2.0 Request Builder, Hosted/Stdio Endpoint Generator & Apify MCP Launcher (18 Live Apify MCPs + 22 uvx Servers)",
+    "base_url": "https://allengoldon.github.io/mcp-client-sandbox-tester",
+    "repo_url": "https://github.com/allengoldon/mcp-client-sandbox-tester",
+    "author": "DevPulse Labs",
+    "apify_publisher": "devpulse_labs",
+    "apify_profile_url": "https://apify.com/devpulse_labs",
+    "gumroad_store_url": "https://havsoul.gumroad.com/",
+    "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'"
+  },
+  "clients": [
+    {
+      "id": "vscode",
+      "name": "VS Code",
+      "root_key": "servers",
+      "config_filename": "mcp.json",
+      "paths": {
+        "workspace": ".vscode/mcp.json",
+        "user": "User Configuration (MCP: Open User Configuration)"
+      },
+      "remote_note": "VS Code uses top-level \"servers\" with explicit \"type\": \"http\" or \"stdio\"."
+    },
+    {
+      "id": "claude-desktop",
+      "name": "Claude Desktop",
+      "root_key": "mcpServers",
+      "config_filename": "claude_desktop_config.json",
+      "paths": {
+        "macos": "~/Library/Application Support/Claude/claude_desktop_config.json",
+        "windows": "%APPDATA%\\Claude\\claude_desktop_config.json",
+        "linux": "~/.config/Claude/claude_desktop_config.json"
+      },
+      "remote_note": "Uses npx mcp-remote for Streamable HTTP in claude_desktop_config.json, or paste the Hosted MCP URL in Claude Custom Connectors."
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "root_key": "mcpServers",
+      "config_filename": "mcp.json",
+      "paths": {
+        "project": ".cursor/mcp.json",
+        "global": "~/.cursor/mcp.json"
+      },
+      "remote_note": "Native Streamable HTTP with url + Authorization Bearer header."
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "root_key": "mcpServers",
+      "config_filename": "mcp_config.json",
+      "paths": {
+        "global": "~/.codeium/windsurf/mcp_config.json"
+      },
+      "remote_note": "Windsurf expects \"serverUrl\" instead of \"url\" for remote Streamable HTTP MCP endpoints."
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "root_key": "mcpServers",
+      "config_filename": "cline_mcp_settings.json",
+      "paths": {
+        "extension": "cline_mcp_settings.json (MCP Servers -> Configure)"
+      },
+      "remote_note": "Uses \"type\": \"streamableHttp\" alongside url, headers, disabled: false, and autoApprove: []."
+    }
+  ],
+  "tools": [
+    {
+      "slug": "json-rpc-builder",
+      "tab_id": "rpc",
+      "badge": "JSON-RPC 2.0 · Zero Upload",
+      "short_title": "JSON-RPC Builder",
+      "title": "Interactive MCP JSON-RPC 2.0 Request Builder & curl Generator",
+      "seo_title": "MCP JSON-RPC 2.0 Request Builder & Streamable HTTP curl Generator",
+      "summary": "Build valid initialize, notifications/initialized, tools/list, and tools/call JSON-RPC 2.0 payloads with prefilled schemas for all 22 MCP servers, plus Streamable HTTP curl and stdio pipe commands.",
+      "description": "Zero-upload browser-only MCP JSON-RPC 2.0 payload builder, offline schema validator, dry-run response simulator, and curl Streamable HTTP / uvx stdio command generator."
+    },
+    {
+      "slug": "endpoint-config-generator",
+      "tab_id": "configs",
+      "badge": "5 AI Clients · Hosted & uvx",
+      "short_title": "Endpoint Configs",
+      "title": "MCP Hosted & uvx Stdio Endpoint Config Generator",
+      "seo_title": "Multi-Client MCP Endpoint Config Generator (.vscode, Claude, Cursor, Windsurf)",
+      "summary": "Multi-select from 18 live Apify Hosted MCP servers or 22 zero-clone uvx commands to export .vscode/mcp.json, claude_desktop_config.json, .cursor/mcp.json, Windsurf, and Cline configs.",
+      "description": "Generate copy-paste .vscode/mcp.json, Claude Desktop, Cursor, Windsurf, and Cline configurations for Apify Hosted Streamable HTTP and local zero-clone uvx stdio MCP servers."
+    },
+    {
+      "slug": "apify-mcp-launcher",
+      "tab_id": "launcher",
+      "badge": "18 Live Apify · 22 uvx",
+      "short_title": "Apify MCP Launcher",
+      "title": "All 18 Live Apify Hosted MCP Servers & 22 uvx Launcher",
+      "seo_title": "18 Live Apify Hosted MCP Servers & 22 uvx Commands Launcher",
+      "summary": "Search, filter, and launch all 18 live Apify Hosted MCP servers (including newly live OpenFDA, SEC EDGAR, Website Tech Stack, GitHub Adoption & LLM Pricing) and all 22 zero-clone uvx commands.",
+      "description": "Interactive catalog and launcher for all 18 live DevPulse Labs Apify Hosted MCP servers and 22 zero-clone Python stdlib uvx MCP repositories."
+    }
+  ],
+  "monetization_ctas": [
+    {
+      "id": "devpulse-all-access-bundle",
+      "badge": "LIVE #9 · $99 Solo / $149 Agency",
+      "title": "DevPulse All-Access Bundle (Save 60%+)",
+      "description": "Complete source code for OpsGuard, MCP Starter Kit, AI GEO Agency Kit & DevSecOps Evidence Pack + Unified Audit CLI & All-Apify MCP Enterprise Bridge.",
+      "url": "https://havsoul.gumroad.com/l/devpulse-all-access-bundle",
+      "cta_label": "Get All-Access ($99/$149) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "n8n-b2b-compliance-automation-pack",
+      "badge": "LIVE #13 · $49 Solo / $99 Team",
+      "title": "n8n B2B Compliance Automation Pack",
+      "description": "6 production-hardened n8n & AI-Agent blueprints (SEC 8-K/13F, OFAC KYB, CISA KEV SLA, Tech Stack, API Changelog, Federal Grants) with Apify PPE guardrails.",
+      "url": "https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack",
+      "cta_label": "Get n8n Pack ($49/$99) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "mcp-production-starter-kit",
+      "badge": "LIVE #3 · $29 Starter / $49 Pro",
+      "title": "MCP Production Starter Kit",
+      "description": "5 standalone Python 3.9+ stdlib & TypeScript Node 18+ stdio + Streamable HTTP MCP templates with SSRF DNS pinning, rate limits & budget circuit breakers.",
+      "url": "https://havsoul.gumroad.com/l/mcp-production-starter-kit",
+      "cta_label": "Get MCP Starter Kit ($29/$49) →",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "devpulse-ai-ready-pr-gate",
+      "badge": "FREE GITHUB ACTION · v1",
+      "title": "DevPulse AI-Ready PR Gate",
+      "description": "Zero-dependency GitHub Composite Action: OpenAPI breaking-change diff, CSP & HTTP Headers A+-F grader, llms.txt AI Readiness & secret/SSRF scan on every PR.",
+      "url": "https://github.com/allengoldon/devpulse-ai-ready-pr-gate",
+      "cta_label": "Use PR Gate Action →",
+      "rel": "noopener noreferrer"
+    }
+  ],
+  "live_gumroad_products": [
+    {
+      "id": "devpulse-all-access-bundle",
+      "num": 9,
+      "name": "DevPulse B2B Ops, GEO, DevSecOps & MCP All-Access Bundle",
+      "price": "$99 Solo / $149 Agency",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/devpulse-all-access-bundle"
+    },
+    {
+      "id": "n8n-b2b-compliance-automation-pack",
+      "num": 13,
+      "name": "n8n B2B Compliance & Intelligence Automation Pack",
+      "price": "$49 Solo / $99 Team",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/n8n-b2b-compliance-automation-pack"
+    },
+    {
+      "id": "mcp-production-starter-kit",
+      "num": 3,
+      "name": "MCP Server & AI Agent Guardrail Production Starter Kit",
+      "price": "$29 Starter / $49 Pro",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/mcp-production-starter-kit"
+    },
+    {
+      "id": "opsguard-automation-pack",
+      "num": 1,
+      "name": "OpsGuard Automation Pack (n8n & Make)",
+      "price": "$29 / $49 / $79",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/opsguard-automation-pack"
+    },
+    {
+      "id": "local-csv-invoice-auditor-pro",
+      "num": 2,
+      "name": "Local CSV & Invoice Instant Auditor Pro",
+      "price": "$29 Pro / $79 Team",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/local-csv-invoice-auditor-pro"
+    },
+    {
+      "id": "web-table-docs-clipper-pro",
+      "num": 4,
+      "name": "Web Table & Docs Clipper Pro",
+      "price": "$19 Personal / $49 Team",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/web-table-docs-clipper-pro"
+    },
+    {
+      "id": "ai-geo-audit-agency-kit",
+      "num": 5,
+      "name": "AI Search GEO/SEO Agency Delivery Kit",
+      "price": "$29 Solo / $59 Agency",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit"
+    },
+    {
+      "id": "devsecops-evidence-pack",
+      "num": 6,
+      "name": "DevSecOps & Vendor KYB Evidence Pack",
+      "price": "$29 Solo / $59 Team",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/devsecops-evidence-pack"
+    },
+    {
+      "id": "ai-geo-schema-inspector-pro",
+      "num": 7,
+      "name": "AI Search (llms.txt) & Schema.org Live Page Auditor Pro",
+      "price": "$19 Personal / $49 Team",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/ai-geo-schema-inspector-pro"
+    }
+  ],
+  "mcp_servers": [
+    {
+      "num": 1,
+      "id": "api-changelog-breaking-monitor",
+      "bin": "api-changelog-breaking-monitor",
+      "name": "API Changelog & Breaking Monitor MCP",
+      "category": "API DevOps",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["diff_openapi_specs", "check_api_changelogs"],
+      "sources": "OpenAPI/Swagger specs, GitHub Releases, RSS/Atom, HTML changelogs",
+      "summary": "Semantic OpenAPI/Swagger AST diffing plus RSS/Atom, GitHub Releases, and HTML changelog monitoring."
+    },
+    {
+      "num": 2,
+      "id": "rd-topic-radar-mcp",
+      "bin": "rd-topic-radar-mcp",
+      "name": "R&D Topic Radar MCP",
+      "category": "Research Intel",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["search_rd_topic", "get_source_coverage", "estimate_ppe_cost"],
+      "sources": "arXiv Atom API, GitHub Search/Releases, OpenAlex Works API",
+      "summary": "Unified R&D intelligence across arXiv Atom API, GitHub Search/Releases, and OpenAlex citations."
+    },
+    {
+      "num": 3,
+      "id": "global-tender-radar-mcp",
+      "bin": "global-tender-radar-mcp",
+      "name": "Global Gov Tender & Procurement Radar MCP",
+      "category": "Gov Procurement",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["search_global_tenders", "get_tender_brief", "list_supported_sources"],
+      "sources": "UK Find a Tender Service (OCDS), World Bank Procurement Notices",
+      "summary": "Monitors UK Find a Tender (OCDS) and World Bank Procurement Notices with deadline urgency scoring."
+    },
+    {
+      "num": 4,
+      "id": "ai-site-seo-llms-audit-mcp",
+      "bin": "ai-site-seo-llms-audit-mcp",
+      "name": "AI Site Readiness (llms.txt) & SEO Auditor MCP",
+      "category": "Technical SEO & GEO",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["audit_site_readiness", "check_ai_crawler_policy", "get_audit_report_markdown"],
+      "sources": "/llms.txt, /robots.txt, XML Sitemaps, HTML/JSON-LD, TLS Socket",
+      "summary": "Zero-browser auditor for /llms.txt, /robots.txt AI bots, JSON-LD, XML sitemaps, TLS, and headers."
+    },
+    {
+      "num": 5,
+      "id": "us-startup-funding-radar-mcp",
+      "bin": "us-startup-funding-radar-mcp",
+      "name": "US Startup Funding (Form D) & 8-K Radar MCP",
+      "category": "B2B Lead Intel",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["search_us_funding_signals", "get_funding_radar_brief", "list_supported_sources"],
+      "sources": "SEC EDGAR EFTS, Submissions JSON, Form D XML (sec.gov)",
+      "summary": "Queries official SEC EDGAR EFTS, Submissions JSON, and Form D XML for corporate funding triggers."
+    },
+    {
+      "num": 6,
+      "id": "package-supply-chain-intel-mcp",
+      "bin": "package-supply-chain-intel-mcp",
+      "name": "npm & PyPI Supply Chain Health & OSV Intel MCP",
+      "category": "DevSecOps",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["audit_package_supply_chain", "get_package_health_brief", "list_supported_registries"],
+      "sources": "npm Registry, npm Downloads, PyPI JSON, OSV.dev Vulnerability API",
+      "summary": "Combines npm Registry, PyPI JSON, and OSV.dev CVE advisories into a 0-100 health score."
+    },
+    {
+      "num": 7,
+      "id": "hn-signal-radar-mcp",
+      "bin": "hn-signal-radar-mcp",
+      "name": "Hacker News & Show HN Signal Radar MCP",
+      "category": "Market Signals",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["scan_hn_signals", "get_hn_trend_brief", "list_hn_sources_and_taxonomy"],
+      "sources": "Algolia Hacker News Search API v1 (hn.algolia.com/api/v1)",
+      "summary": "Uses Algolia HN Search API v1 to surface B2B pain points, Show HN launches, and competitor signals."
+    },
+    {
+      "num": 8,
+      "id": "ofac-sanctions-kyb-radar-mcp",
+      "bin": "ofac-sanctions-kyb-radar-mcp",
+      "name": "OFAC Sanctions & Trade Compliance KYB Radar MCP",
+      "category": "KYB & Compliance",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["screen_entities", "generate_compliance_audit_brief", "list_supported_sources"],
+      "sources": "US Treasury OFAC SDN & Non-SDN, US Trade.gov Consolidated Screening List",
+      "summary": "Corporate & vessel KYB screening against official US Treasury OFAC SDN, Non-SDN, and Trade.gov CSL."
+    },
+    {
+      "num": 9,
+      "id": "domain-tls-dns-security-mcp",
+      "bin": "domain-tls-dns-security-mcp",
+      "name": "Domain TLS/SSL, DoH DNS & Security Headers Radar MCP",
+      "category": "Domain & AppSec",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["audit_domains", "generate_security_posture_brief", "list_security_checks"],
+      "sources": "Direct SNI TLS Sockets, Cloudflare/Google DoH (SPF/DMARC/CAA), HTTPS Headers",
+      "summary": "Protocol-level TLS/SSL X.509 cert expiry, DoH DNS (SPF/DMARC/DKIM/BIMI/CAA), and security headers."
+    },
+    {
+      "num": 10,
+      "id": "cisa-kev-nvd-radar-mcp",
+      "bin": "cisa-kev-nvd-radar-mcp",
+      "name": "CISA KEV & NIST NVD CVE Security Radar MCP",
+      "category": "Vulnerability Intel",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["search_kev_nvd_vulnerabilities", "lookup_cve_intelligence", "get_kev_security_brief", "list_intel_sources"],
+      "sources": "CISA Known Exploited Vulnerabilities (KEV) Catalog, NIST NVD CVE 2.0 API",
+      "summary": "Prioritizes CISA KEV exploited vulnerabilities and NIST NVD CVEs with CVSS/SSVC scoring."
+    },
+    {
+      "num": 11,
+      "id": "clinical-trials-biotech-radar-mcp",
+      "bin": "clinical-trials-biotech-radar-mcp",
+      "name": "ClinicalTrials.gov v2 & OpenFDA Biotech Radar MCP",
+      "category": "Biotech & Pharma",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["search_clinical_trials", "lookup_nct_trial_intel", "lookup_fda_drug_approvals", "get_clinical_trials_brief", "list_intel_sources"],
+      "sources": "NIH ClinicalTrials.gov API v2, FDA OpenFDA Drugs@FDA API",
+      "summary": "Tracks Phase 1-4 clinical trial milestones, recruitment status, and OpenFDA drug approvals."
+    },
+    {
+      "num": 12,
+      "id": "podcast-rss-intel-mcp",
+      "bin": "podcast-rss-intel-mcp",
+      "name": "Podcast RSS & Apple iTunes Intel Radar MCP",
+      "category": "Media & GTM",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["search_podcasts_and_rss", "inspect_podcast_rss_feeds", "get_podcast_intel_brief", "list_intel_sources"],
+      "sources": "Apple iTunes Podcast Search API, Public RSS 2.0 / Atom 1.0 XML Feeds",
+      "summary": "Zero-PII podcast discovery, active-feed cadence scoring, and episode/guest topic intelligence."
+    },
+    {
+      "num": 13,
+      "id": "grants-gov-funding-radar-mcp",
+      "bin": "grants-gov-funding-radar-mcp",
+      "name": "US Grants.gov & USASpending Federal Funding Radar MCP",
+      "category": "Gov Grants",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["search_federal_grants", "fetch_grant_opportunity_details", "get_grants_funding_brief", "list_funding_sources"],
+      "sources": "Grants.gov (search2 & fetchOpportunity), USASpending.gov Awards API v2",
+      "summary": "Monitors open federal grant notices and USASpending historical award benchmarks."
+    },
+    {
+      "num": 14,
+      "id": "sec-edgar-13f-8k-radar-mcp",
+      "bin": "sec-edgar-13f-8k-radar-mcp",
+      "name": "SEC EDGAR 8-K, 10-K, 13F, Form 4 & XBRL Radar MCP",
+      "category": "Financial & RegTech",
+      "apify_live": true,
+      "newly_live": true,
+      "tools": ["search_sec_edgar_filings", "lookup_company_xbrl_facts", "get_sec_filing_brief", "list_sec_edgar_sources"],
+      "sources": "SEC EDGAR JSON APIs (sec.gov, data.sec.gov, efts.sec.gov)",
+      "summary": "Newly live on Apify! Screens SEC 8-K/10-K/13F/Form 4 filings and structured XBRL company facts."
+    },
+    {
+      "num": 15,
+      "id": "openfda-regulatory-radar-mcp",
+      "bin": "openfda-regulatory-radar-mcp",
+      "name": "OpenFDA Medical Device Recall, 510(k) & Drug Radar MCP",
+      "category": "MedTech & FDA",
+      "apify_live": true,
+      "newly_live": true,
+      "tools": ["search_fda_regulatory_signals", "lookup_510k_clearance", "get_fda_regulatory_brief", "list_openfda_sources"],
+      "sources": "Official OpenFDA JSON APIs (api.fda.gov)",
+      "summary": "Newly live on Apify! Audits Class I/II/III device recalls, 510(k) clearances, and drug enforcements."
+    },
+    {
+      "num": 16,
+      "id": "federal-register-rulemaking-radar-mcp",
+      "bin": "federal-register-rulemaking-radar-mcp",
+      "name": "US Federal Register Rulemaking & EO Radar MCP",
+      "category": "Policy & RegTech",
+      "apify_live": false,
+      "newly_live": false,
+      "tools": ["search_federal_register", "lookup_federal_register_document", "list_federal_register_agencies", "get_federal_register_brief", "list_federal_register_sources"],
+      "sources": "US Federal Register API v1 (federalregister.gov)",
+      "summary": "Tracks US Federal Register final/proposed rules, Executive Orders, and comment deadlines (uvx ready)."
+    },
+    {
+      "num": 17,
+      "id": "website-tech-stack-headers-mcp",
+      "bin": "website-tech-stack-headers-mcp",
+      "name": "Website Tech Stack, Security Headers (A+-F) & AI Readiness MCP",
+      "category": "AppSec & GTM",
+      "apify_live": true,
+      "newly_live": true,
+      "tools": ["fingerprint_websites", "audit_security_headers", "check_ai_agent_readiness", "get_tech_stack_audit_brief", "list_tech_signatures"],
+      "sources": "Direct HTTP/HTML/TLS Sockets, /llms.txt, /robots.txt, JSON-LD",
+      "summary": "Newly live on Apify! Fingerprints 124+ tech stacks, grades security headers A+-F, and audits AI readiness."
+    },
+    {
+      "num": 18,
+      "id": "saas-ai-statuspage-incident-radar-mcp",
+      "bin": "saas-ai-statuspage-incident-radar-mcp",
+      "name": "SaaS & AI Statuspage Outage & SLA Radar MCP",
+      "category": "SRE & Status",
+      "apify_live": false,
+      "newly_live": false,
+      "tools": ["analyze_saas_status_health", "lookup_vendor_status", "check_custom_statuspage_url", "get_saas_incident_brief", "list_curated_statuspage_vendors"],
+      "sources": "Official Statuspage v2 JSON (/api/v2/summary.json, /api/v2/incidents.json)",
+      "summary": "Monitors official Cloud, AI & SaaS Statuspage v2 incidents, degraded components, and 30d SLA (uvx ready)."
+    },
+    {
+      "num": 19,
+      "id": "github-repo-adoption-health-mcp",
+      "bin": "github-repo-adoption-health-mcp",
+      "name": "GitHub, npm, PyPI & deps.dev OSS Adoption Radar MCP",
+      "category": "OSS & DevTools",
+      "apify_live": true,
+      "newly_live": true,
+      "tools": ["analyze_oss_adoption_health", "lookup_repo_traction", "lookup_package_downloads", "get_oss_adoption_brief", "list_oss_telemetry_sources"],
+      "sources": "GitHub REST API, npm Registry/Downloads, PyPI/pypistats.org, Google deps.dev v3alpha",
+      "summary": "Newly live on Apify! Evaluates OSS repo velocity, npm/PyPI downloads, and deps.dev OpenSSF scorecard."
+    },
+    {
+      "num": 20,
+      "id": "llm-api-pricing-context-radar-mcp",
+      "bin": "llm-api-pricing-context-radar-mcp",
+      "name": "LLM API Pricing, Context & FinOps Radar MCP",
+      "category": "AI FinOps",
+      "apify_live": true,
+      "newly_live": true,
+      "tools": ["analyze_llm_pricing_radar", "lookup_model_pricing", "estimate_monthly_workload_cost", "get_llm_pricing_brief", "list_pricing_radar_sources"],
+      "sources": "OpenRouter /api/v1/models, LiteLLM model_prices_and_context_window.json",
+      "summary": "Newly live on Apify! Compares live LLM token pricing, context windows, and monthly workload costs."
+    },
+    {
+      "num": 21,
+      "id": "worldbank-macro-fx-country-radar-mcp",
+      "bin": "worldbank-macro-fx-country-radar-mcp",
+      "name": "World Bank Macro & ECB FX Market-Sizing Radar MCP",
+      "category": "Macro & FX",
+      "apify_live": false,
+      "newly_live": false,
+      "tools": ["analyze_country_macro_markets", "get_country_macro_profile", "get_ecb_fx_rates_and_volatility", "get_macro_market_brief", "list_macro_radar_sources"],
+      "sources": "World Bank /v2/, Frankfurter ECB FX /v1/, REST Countries /v3.1/",
+      "summary": "Country macro-market sizing, GDP/inflation indicators, and ECB FX volatility metrics (uvx ready)."
+    },
+    {
+      "num": 22,
+      "id": "scholarly-openalex-crossref-radar-mcp",
+      "bin": "scholarly-openalex-crossref-radar-mcp",
+      "name": "Scholarly Papers, Citations & Funder Radar MCP",
+      "category": "Academic Intel",
+      "apify_live": false,
+      "newly_live": false,
+      "tools": ["search_scholarly_papers", "lookup_doi_citation_funder", "search_openalex_entities", "get_scholarly_research_brief", "list_scholarly_radar_sources"],
+      "sources": "OpenAlex (/works, /authors, /institutions, /funders), Crossref /works",
+      "summary": "Zero-CAPTCHA academic paper search, DOI citation graph, and grant funder discovery (uvx ready)."
+    }
+  ],
+  "sister_sites": [
+    {
+      "name": "1. DevPulse Tools",
+      "url": "https://allengoldon.github.io/devpulse-tools/",
+      "summary": "E-commerce margin/VAT (EN/JA/DE), CSV/TSV/JSON/Markdown converter, local CSV auditor, Cron/Regex lab & LLM cost calculator."
+    },
+    {
+      "name": "2. ZeroUpload Micro-Tools Hub",
+      "url": "https://allengoldon.github.io/zeroupload-micro-tools/",
+      "summary": "JSON/CSV/Diff, Cron simulator, Regex extractor, HTML5 Canvas Image/EXIF compressor, PDF 1.4 builder & JWT decoder."
+    },
+    {
+      "name": "3. MarginLedger Tools",
+      "url": "https://allengoldon.github.io/marginledger-tools/",
+      "summary": "Multilingual (EN/JP/DE/ES) landed cost, import VAT/duty, CBM optimizer, Amazon FBA/Shopify net margin & break-even ROAS."
+    },
+    {
+      "name": "4. JP & DE Freelance Tax Tools",
+      "url": "https://allengoldon.github.io/jp-de-freelance-tools/",
+      "summary": "Japan Qualified Invoice T-number & Denshi Chobo utilities + German §19 UStG, MwSt, IBAN & XRechnung tools."
+    },
+    {
+      "name": "5. DevPulse Extension Privacy Hub",
+      "url": "https://allengoldon.github.io/devpulse-privacy-pages/",
+      "summary": "Zero-telemetry Chrome Web Store privacy policies for DevPulse Labs local-first browser extensions."
+    },
+    {
+      "name": "6. DevPulse GEO Tools",
+      "url": "https://allengoldon.github.io/llms-txt-geo-tools/",
+      "summary": "llms.txt generator & SPA Soft-404 checker, 14 AI crawler robots.txt builder & Schema.org JSON-LD validator."
+    },
+    {
+      "name": "7. DevPulse MCP Config Studio",
+      "url": "https://allengoldon.github.io/mcp-config-studio/",
+      "summary": "Multi-client MCP Config Generator & JSON Schema Validator for Claude Desktop, Cursor, Windsurf, VS Code & Cline."
+    },
+    {
+      "name": "8. DevPulse OpenAPI Diff Studio",
+      "url": "https://allengoldon.github.io/openapi-diff-studio/",
+      "summary": "OpenAPI 3.x / Swagger 2.0, JSON Schema & Webhook Payload breaking-change checker with BREAKING-CHANGES.md export."
+    },
+    {
+      "name": "9. DevPulse JSON Schema & Zod Studio",
+      "url": "https://allengoldon.github.io/json-schema-zod-studio/",
+      "summary": "JSON & YAML to JSON Schema Draft-2020-12, TypeScript, Zod & Pydantic v2 converter + TOON compactness estimator."
+    },
+    {
+      "name": "10. DevPulse CSP & Security Studio",
+      "url": "https://allengoldon.github.io/csp-security-headers-studio/",
+      "summary": "Interactive CSP builder, HTTP Security Header A+-F grader, RFC 9116 security.txt & 14-bot AI robots.txt studio."
+    },
+    {
+      "name": "11. DevPulse n8n Auditor Studio",
+      "url": "https://allengoldon.github.io/n8n-workflow-json-auditor-studio/",
+      "summary": "n8n node-graph linter, secret/SSRF scanner, retryOnFail + continueErrorOutput scorer (0-100) & Apify PPE estimator."
+    },
+    {
+      "name": "12. DevPulse SaaS SLA & Status Studio",
+      "url": "https://allengoldon.github.io/saas-sla-statuspage-studio/",
+      "summary": "99.0%-99.999% SLA error-budget calculator, MTTR/MTBF postmortem builder & Statuspage/Slack/PagerDuty webhook validator."
+    },
+    {
+      "name": "13. DevPulse LLM FinOps Studio",
+      "url": "https://allengoldon.github.io/llm-pricing-finops-calculator/",
+      "summary": "14-model LLM pricing comparator, Prompt Caching & Batch 50% ROI simulator, and 10K-10M RAG TCO CFO brief exporter."
+    },
+    {
+      "name": "14. DevPulse E-Invoice Studio",
+      "url": "https://allengoldon.github.io/eu-de-jp-einvoice-validator-studio/",
+      "summary": "EN/DE/JA XRechnung 3.0 & Peppol BIS 3.0 EN 16931 auditor, Leitweg-ID & USt-IdNr DE+9 validator, and JP T+13 auditor."
+    }
+  ]
+}

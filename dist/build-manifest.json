@@ -1,0 +1,28 @@
+{
+  "schema": "DEVPULSE_STATIC_BUILD_V1",
+  "site_name": "DevPulse MCP Client Sandbox & JSON-RPC Tester",
+  "base_url": "https://allengoldon.github.io/mcp-client-sandbox-tester",
+  "built_at": "2026-12-11T03:44:13Z",
+  "page_count": 8,
+  "file_count": 18,
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "404.html": "25aafc0f912df82a90c16d2efac2bc3138df4a61ea7ab9db4feefb79542c5ce6",
+    "_headers": "083bce74a7e85b874e023e6254fae8093817d6575c1ccdca056c1a6006c309a5",
+    "about/index.html": "efa3477b4866a65e647939012ec326a165a159d6e74cdfee98dd0b068b717d16",
+    "assets/app.js": "701f3a256008699c30136b76e57f400106dafd9ba5899f12d5504aa55d245ad9",
+    "assets/icon.svg": "05ab705e78b4456ce4728af285fb4d14b103b55c2155dd140582791547dd230b",
+    "assets/sandbox-core.js": "09b544d2f531ba28d5de22802302e8b65b56b426ea9a8aacd8e40918fd0e2ae9",
+    "assets/styles.css": "9c7327a6e4d52dbd80f8aaa1c040a4b5e5bfdba3273b85aad123c249fe227f7b",
+    "contact/index.html": "d7b97d3ccbdcabffc2362abd264d639f50a096d1b9a06f753559ba3203672a3a",
+    "index.html": "6b31a19694fdab4d531388ec7379e83cbfa842f5a53a218d6cf1785518a9aab4",
+    "llms.txt": "7ecb88f5cd72bcf460b42f4e1dc92fcb5fe3f5c6085e6106d083625bfea05a08",
+    "manifest.webmanifest": "96935f7ab60a0d2c6e08e653f37205522220beaa755a5213c9be4eebeb078f61",
+    "privacy/index.html": "326e2452fe218f351d116070a860101ba6a85c73ae991d622ba7c4ebf235b6d0",
+    "robots.txt": "878373cda63731b3a3aa484ba6794ee5cfde061059a5cfa321aaf3e9a96ebb3e",
+    "sitemap.xml": "dae12a204c21ea604764216928e8eb51eafb7b184c0583f474cd7627fcf07da2",
+    "tools/apify-mcp-launcher/index.html": "6e8f418b0833f99bc382d24ec2d55e5058bd9a62053c2a709f988ebf5497e1b8",
+    "tools/endpoint-config-generator/index.html": "53c99a4d3568ed3a01de48bc4956e04887c49ba71e022751c430910670c68fdc",
+    "tools/json-rpc-builder/index.html": "8dfd826e0795c04d44ff5f1e7a1031cda28e34ecb483fb22a9462a2c640f5a51"
+  }
+}

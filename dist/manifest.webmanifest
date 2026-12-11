@@ -1,0 +1,16 @@
+{
+  "name": "DevPulse MCP Client Sandbox & JSON-RPC Tester",
+  "short_name": "MCP Sandbox",
+  "description": "100% Client-Side Interactive MCP JSON-RPC 2.0 Request Builder, Hosted/Stdio Endpoint Generator & Apify MCP Launcher (18 Live Apify MCPs + 22 uvx Servers)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
