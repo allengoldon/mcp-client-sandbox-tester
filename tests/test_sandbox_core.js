@@ -16,13 +16,15 @@
   var Core = SandboxCore;
   assert(Boolean(Core), "SandboxCore global must exist");
 
-  // 1. Catalog counts: 22 total, 18 live Apify, 5 newly live
+  // 1. Catalog counts: 24 total, 23 live Apify, 5 newly live
   var all = Core.getAllServers();
   var live = Core.getLiveApifyServers();
   var newly = Core.getNewlyLiveServers();
-  assertEqual(all.length, 22, "total MCP servers");
-  assertEqual(live.length, 18, "live Apify Hosted MCP servers");
+  assertEqual(all.length, 24, "total MCP servers");
+  assertEqual(live.length, 23, "live Apify Hosted MCP servers");
   assertEqual(newly.length, 5, "newly live Apify MCP servers");
+  assert(Core.getServerById("container-image-osv-dockerhub-radar-mcp").apifyLive === true, "container-image-osv live");
+  assert(Core.getServerById("rdap-asn-bgp-whois-radar-mcp").apifyLive === true, "rdap-asn-bgp live");
 
   var expectedNew = [
     "sec-edgar-13f-8k-radar-mcp",
@@ -92,7 +94,7 @@
 
   var bridgeCfg = Core.buildClientConfig("cursor", Core.getLiveApifyServers().map(function (s) { return s.id; }), "apify-bridge");
   var actorsFlagVal = bridgeCfg.mcpServers["devpulse-apify-actors"].args[3];
-  assertEqual(actorsFlagVal.split(",").length, 18, "apify-bridge includes all 18 live actors");
+  assertEqual(actorsFlagVal.split(",").length, 23, "apify-bridge includes all 23 live actors");
 
   // 5. Validator & offline dry-run simulator
   var valOk = Core.validateJsonRpcMessage(JSON.stringify(callReq));

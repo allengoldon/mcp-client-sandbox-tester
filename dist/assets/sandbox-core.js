@@ -465,7 +465,7 @@
       bin: "federal-register-rulemaking-radar-mcp",
       name: "US Federal Register Rulemaking & EO Radar MCP",
       category: "Policy & RegTech",
-      apifyLive: false,
+      apifyLive: true,
       newlyLive: false,
       sources: "US Federal Register API v1 (federalregister.gov)",
       summary: "Tracks US Federal Register final/proposed rules, Executive Orders, and comment deadlines (uvx ready).",
@@ -541,7 +541,7 @@
       bin: "saas-ai-statuspage-incident-radar-mcp",
       name: "SaaS & AI Statuspage Outage & SLA Radar MCP",
       category: "SRE & Status",
-      apifyLive: false,
+      apifyLive: true,
       newlyLive: false,
       sources: "Official Statuspage v2 JSON (/api/v2/summary.json, /api/v2/incidents.json)",
       summary: "Monitors official Cloud, AI & SaaS Statuspage v2 incidents, degraded components, and 30d SLA (uvx ready).",
@@ -693,10 +693,10 @@
       bin: "scholarly-openalex-crossref-radar-mcp",
       name: "Scholarly Papers, Citations & Funder Radar MCP",
       category: "Academic Intel",
-      apifyLive: false,
+      apifyLive: true,
       newlyLive: false,
       sources: "OpenAlex (/works, /authors, /institutions, /funders), Crossref /works",
-      summary: "Zero-CAPTCHA academic paper search, DOI citation graph, and grant funder discovery (uvx ready).",
+      summary: "Zero-config academic paper search, DOI citation graph, and grant funder discovery (Apify Live & uvx ready).",
       tools: [
         {
           name: "search_scholarly_papers",
@@ -721,6 +721,62 @@
         {
           name: "list_scholarly_radar_sources",
           description: "List OpenAlex and Crossref API endpoints.",
+          sampleArgs: {}
+        }
+      ]
+    },
+    {
+      num: 23,
+      id: "rdap-asn-bgp-whois-radar-mcp",
+      bin: "rdap-asn-bgp-whois-radar-mcp",
+      name: "IANA/RIR RDAP + RIPEstat ASN/RPKI & DNS KYB Radar MCP",
+      category: "Security & KYB",
+      apifyLive: true,
+      newlyLive: false,
+      sources: "IANA/RIR RDAP (rdap.org), RIPEstat (network-info, rpki-validation), Google Public DNS",
+      summary: "Domain & IP KYB trust scoring (0-100), RPKI route origin validation, ASN ownership & DNS posture (Apify Live & uvx ready).",
+      tools: [
+        {
+          name: "analyze_domain_kyb_trust",
+          description: "Score domain age, RDAP registrar metadata, ASN ownership, RPKI validity, and DNS trust.",
+          sampleArgs: { domains: ["github.com", "cloudflare.com"] }
+        },
+        {
+          name: "lookup_ip_asn_rpki",
+          description: "Resolve BGP prefix, Autonomous System Number, and RPKI ROA validation status.",
+          sampleArgs: { ip: "1.1.1.1" }
+        },
+        {
+          name: "list_rdap_radar_sources",
+          description: "List official RDAP, RIPEstat, and Google Public DNS endpoints.",
+          sampleArgs: {}
+        }
+      ]
+    },
+    {
+      num: 24,
+      id: "container-image-osv-dockerhub-radar-mcp",
+      bin: "container-image-osv-dockerhub-radar-mcp",
+      name: "Docker Hub v2 + Google OSV & CISA KEV Container Radar MCP",
+      category: "DevSecOps & Containers",
+      apifyLive: true,
+      newlyLive: false,
+      sources: "Docker Hub Registry v2 API, Google OSV (/v1/querybatch), U.S. CISA KEV Catalog",
+      summary: "Multi-arch amd64/arm64 audit, digest drift vs :latest, Dockerfile & CycloneDX/SPDX SBOM CVE/KEV scoring (Apify Live & uvx ready).",
+      tools: [
+        {
+          name: "audit_container_images",
+          description: "Inspect Docker Hub tags, multi-arch manifests, digest drift vs :latest, and image trust score.",
+          sampleArgs: { images: ["library/python:3.12-slim", "library/nginx:alpine"] }
+        },
+        {
+          name: "audit_dockerfile_or_sbom_cves",
+          description: "Match pinned Dockerfile or CycloneDX/SPDX SBOM dependencies against Google OSV & CISA KEV.",
+          sampleArgs: { packages: [{ ecosystem: "PyPI", name: "requests", version: "2.31.0" }] }
+        },
+        {
+          name: "list_container_radar_sources",
+          description: "List Docker Hub v2, Google OSV, and CISA KEV API endpoints.",
           sampleArgs: {}
         }
       ]
