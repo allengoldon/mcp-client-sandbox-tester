@@ -840,6 +840,8 @@
     }
   };
 
+  var APIFY_PROFILE_BASE = "https://apify.com/devpulse_labs";
+
   function enrichServer(raw) {
     return {
       num: raw.num,
@@ -852,7 +854,7 @@
       sources: raw.sources,
       summary: raw.summary,
       tools: raw.tools.slice(),
-      apifyUrl: "https://apify.com/devpulse_labs/" + raw.id,
+      apifyUrl: APIFY_PROFILE_BASE + "/" + raw.id,
       hostedUrl: "https://mcp.apify.com/?actors=devpulse_labs/" + raw.id,
       githubUrl: "https://github.com/allengoldon/" + raw.id,
       uvxArgs: ["--from", "git+https://github.com/allengoldon/" + raw.id, raw.bin, "--mcp"],

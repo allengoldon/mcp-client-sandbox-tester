@@ -2,7 +2,7 @@
   "schema": "DEVPULSE_STATIC_BUILD_V1",
   "site_name": "DevPulse MCP Client Sandbox & JSON-RPC Tester",
   "base_url": "https://allengoldon.github.io/mcp-client-sandbox-tester",
-  "built_at": "2026-12-25T01:42:44Z",
+  "built_at": "2026-12-25T02:35:56Z",
   "page_count": 8,
   "file_count": 18,
   "files": {
@@ -12,7 +12,7 @@
     "about/index.html": "079da129b4fc2f5b03f7b53e81c57813b6723a366e391e3e392d0d840ba92173",
     "assets/app.js": "701f3a256008699c30136b76e57f400106dafd9ba5899f12d5504aa55d245ad9",
     "assets/icon.svg": "05ab705e78b4456ce4728af285fb4d14b103b55c2155dd140582791547dd230b",
-    "assets/sandbox-core.js": "579a44dac0b7e2645eca9d36d92e23f7c08b6b2117a38ca54bf2b1e3f90db592",
+    "assets/sandbox-core.js": "a410395d1988fb528f8adaa16a7ae42266a0b19556192a43dd1021689a037203",
     "assets/styles.css": "8f0db173d19993377c495abbc4796ef500433136b80700fd915348ceeb6f5687",
     "contact/index.html": "d51da87511fb24c8b10c076e18f4163d7996343c323c797b0018b6f4abd1d1ca",
     "index.html": "b725a2c6aa3dfbfdad9a3821c7e089d83d86235c5177c7437e2d9845da675405",
