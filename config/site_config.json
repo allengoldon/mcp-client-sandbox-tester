@@ -2,7 +2,7 @@
   "site": {
     "name": "DevPulse MCP Client Sandbox & JSON-RPC Tester",
     "short_name": "MCP Sandbox",
-    "tagline": "100% Client-Side Interactive MCP JSON-RPC 2.0 Request Builder, Hosted/Stdio Endpoint Generator & Apify MCP Launcher (18 Live Apify MCPs + 22 uvx Servers)",
+    "tagline": "100% Client-Side Interactive MCP JSON-RPC 2.0 Request Builder, Hosted/Stdio Endpoint Generator & Apify MCP Launcher (23 Live Apify MCPs + 24 uvx Servers)",
     "base_url": "https://allengoldon.github.io/mcp-client-sandbox-tester",
     "repo_url": "https://github.com/allengoldon/mcp-client-sandbox-tester",
     "author": "DevPulse Labs",
@@ -75,7 +75,7 @@
       "short_title": "JSON-RPC Builder",
       "title": "Interactive MCP JSON-RPC 2.0 Request Builder & curl Generator",
       "seo_title": "MCP JSON-RPC 2.0 Request Builder & Streamable HTTP curl Generator",
-      "summary": "Build valid initialize, notifications/initialized, tools/list, and tools/call JSON-RPC 2.0 payloads with prefilled schemas for all 22 MCP servers, plus Streamable HTTP curl and stdio pipe commands.",
+      "summary": "Build valid initialize, notifications/initialized, tools/list, and tools/call JSON-RPC 2.0 payloads with prefilled schemas for all 24 MCP servers, plus Streamable HTTP curl and stdio pipe commands.",
       "description": "Zero-upload browser-only MCP JSON-RPC 2.0 payload builder, offline schema validator, dry-run response simulator, and curl Streamable HTTP / uvx stdio command generator."
     },
     {
@@ -85,18 +85,18 @@
       "short_title": "Endpoint Configs",
       "title": "MCP Hosted & uvx Stdio Endpoint Config Generator",
       "seo_title": "Multi-Client MCP Endpoint Config Generator (.vscode, Claude, Cursor, Windsurf)",
-      "summary": "Multi-select from 18 live Apify Hosted MCP servers or 22 zero-clone uvx commands to export .vscode/mcp.json, claude_desktop_config.json, .cursor/mcp.json, Windsurf, and Cline configs.",
+      "summary": "Multi-select from 23 live Apify Hosted MCP servers or 24 zero-clone uvx commands to export .vscode/mcp.json, claude_desktop_config.json, .cursor/mcp.json, Windsurf, and Cline configs.",
       "description": "Generate copy-paste .vscode/mcp.json, Claude Desktop, Cursor, Windsurf, and Cline configurations for Apify Hosted Streamable HTTP and local zero-clone uvx stdio MCP servers."
     },
     {
       "slug": "apify-mcp-launcher",
       "tab_id": "launcher",
-      "badge": "18 Live Apify · 22 uvx",
+      "badge": "23 Live Apify · 24 uvx",
       "short_title": "Apify MCP Launcher",
-      "title": "All 18 Live Apify Hosted MCP Servers & 22 uvx Launcher",
-      "seo_title": "18 Live Apify Hosted MCP Servers & 22 uvx Commands Launcher",
-      "summary": "Search, filter, and launch all 18 live Apify Hosted MCP servers (including newly live OpenFDA, SEC EDGAR, Website Tech Stack, GitHub Adoption & LLM Pricing) and all 22 zero-clone uvx commands.",
-      "description": "Interactive catalog and launcher for all 18 live DevPulse Labs Apify Hosted MCP servers and 22 zero-clone Python stdlib uvx MCP repositories."
+      "title": "All 23 Live Apify Hosted MCP Servers & 24 uvx Launcher",
+      "seo_title": "23 Live Apify Hosted MCP Servers & 24 uvx Commands Launcher",
+      "summary": "Search, filter, and launch all 23 live Apify Hosted MCP servers (including Container Image OSV/Docker Hub, RDAP/ASN KYB, CISA KEV, SEC EDGAR & LLM Pricing) and all 24 zero-clone uvx commands.",
+      "description": "Interactive catalog and launcher for all 23 live DevPulse Labs Apify Hosted MCP servers and 24 zero-clone Python stdlib uvx MCP repositories."
     }
   ],
   "monetization_ctas": [
@@ -209,6 +209,38 @@
       "price": "$19 Personal / $49 Team",
       "status": "LIVE",
       "url": "https://havsoul.gumroad.com/l/ai-geo-schema-inspector-pro"
+    },
+    {
+      "id": "us-regulatory-sec-federal-register-pack",
+      "num": 14,
+      "name": "US Regulatory Intelligence Kit (SEC EDGAR, Federal Register & OFAC KYB)",
+      "price": "$49 Solo / $99 Team",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/us-regulatory-sec-federal-register-pack"
+    },
+    {
+      "id": "ai-finops-provider-sla-control-pack",
+      "num": 15,
+      "name": "AI Engineering FinOps & Provider SLA Control Pack",
+      "price": "$39 Solo / $79 Team",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/ai-finops-provider-sla-control-pack"
+    },
+    {
+      "id": "eu-xrechnung-japan-einvoice-compliance-pack",
+      "num": 16,
+      "name": "2025-2026 EU XRechnung EN 16931 & Japan Qualified Invoice Kit",
+      "price": "$39 Solo / $79 Team",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/eu-xrechnung-japan-einvoice-compliance-pack"
+    },
+    {
+      "id": "devpulse-mcp-openapi-guardian-pro",
+      "num": 17,
+      "name": "DevPulse MCP & OpenAPI Guardian Pro",
+      "price": "$29 Solo / $59 Team",
+      "status": "LIVE",
+      "url": "https://havsoul.gumroad.com/l/devpulse-mcp-openapi-guardian-pro"
     }
   ],
   "mcp_servers": [
@@ -398,7 +430,7 @@
       "bin": "federal-register-rulemaking-radar-mcp",
       "name": "US Federal Register Rulemaking & EO Radar MCP",
       "category": "Policy & RegTech",
-      "apify_live": false,
+      "apify_live": true,
       "newly_live": false,
       "tools": ["search_federal_register", "lookup_federal_register_document", "list_federal_register_agencies", "get_federal_register_brief", "list_federal_register_sources"],
       "sources": "US Federal Register API v1 (federalregister.gov)",
@@ -422,7 +454,7 @@
       "bin": "saas-ai-statuspage-incident-radar-mcp",
       "name": "SaaS & AI Statuspage Outage & SLA Radar MCP",
       "category": "SRE & Status",
-      "apify_live": false,
+      "apify_live": true,
       "newly_live": false,
       "tools": ["analyze_saas_status_health", "lookup_vendor_status", "check_custom_statuspage_url", "get_saas_incident_brief", "list_curated_statuspage_vendors"],
       "sources": "Official Statuspage v2 JSON (/api/v2/summary.json, /api/v2/incidents.json)",
@@ -470,11 +502,35 @@
       "bin": "scholarly-openalex-crossref-radar-mcp",
       "name": "Scholarly Papers, Citations & Funder Radar MCP",
       "category": "Academic Intel",
-      "apify_live": false,
+      "apify_live": true,
       "newly_live": false,
       "tools": ["search_scholarly_papers", "lookup_doi_citation_funder", "search_openalex_entities", "get_scholarly_research_brief", "list_scholarly_radar_sources"],
       "sources": "OpenAlex (/works, /authors, /institutions, /funders), Crossref /works",
-      "summary": "Zero-CAPTCHA academic paper search, DOI citation graph, and grant funder discovery (uvx ready)."
+      "summary": "Zero-CAPTCHA academic paper search, DOI citation graph, and grant funder discovery."
+    },
+    {
+      "num": 23,
+      "id": "rdap-asn-bgp-whois-radar-mcp",
+      "bin": "rdap-asn-bgp-whois-radar-mcp",
+      "name": "IANA/RIR RDAP + RIPEstat ASN/RPKI & DNS KYB Trust Radar MCP",
+      "category": "Network & Domain KYB",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["analyze_rdap_asn_targets", "inspect_domain_kyb_trust", "inspect_ip_or_asn_rpki", "get_rdap_asn_brief", "list_rdap_asn_sources"],
+      "sources": "IANA/RIR RDAP (rdap.org), RIPEstat RPKI/ASN, Google Public DNS",
+      "summary": "Brand & vendor domain KYB trust scoring (0-100), RDAP registration audit, and RIPEstat ASN/RPKI validation."
+    },
+    {
+      "num": 24,
+      "id": "container-image-osv-dockerhub-radar-mcp",
+      "bin": "container-image-osv-dockerhub-radar-mcp",
+      "name": "Docker Hub v2 + Google OSV & CISA KEV Container Image Radar MCP",
+      "category": "Container Security",
+      "apify_live": true,
+      "newly_live": false,
+      "tools": ["analyze_container_images", "inspect_dockerhub_image_tags", "lookup_osv_kev_packages", "audit_dockerfile_supply_chain", "get_container_osv_brief", "list_container_osv_sources"],
+      "sources": "Docker Hub v2 Tags API, Google OSV /v1/querybatch, CISA KEV Catalog",
+      "summary": "Multi-arch Docker Hub digest drift, Dockerfile supply-chain audit, and OSV + CISA KEV vulnerability scoring."
     }
   ],
   "sister_sites": [
@@ -547,6 +603,11 @@
       "name": "14. DevPulse E-Invoice Studio",
       "url": "https://allengoldon.github.io/eu-de-jp-einvoice-validator-studio/",
       "summary": "EN/DE/JA XRechnung 3.0 & Peppol BIS 3.0 EN 16931 auditor, Leitweg-ID & USt-IdNr DE+9 validator, and JP T+13 auditor."
+    },
+    {
+      "name": "15. DevPulse AI-Ready PR Gate Studio",
+      "url": "https://allengoldon.github.io/mcp-github-action-pr-gate-studio/",
+      "summary": "Browser CI readiness scorer (A+-F) for OpenAPI diffs, CSP headers, llms.txt & secrets with 1-click GitHub Actions YAML export."
     }
   ]
 }

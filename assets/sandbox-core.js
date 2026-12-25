@@ -1194,7 +1194,7 @@
     }
 
     if (mode === "hosted-apify" && Object.keys(serversMap).length === 0) {
-      throw new Error("None of the selected servers are live on Apify Store yet. Switch to uvx-stdio mode or select from the 18 live Apify MCPs.");
+      throw new Error("None of the selected servers are live on Apify Store yet. Switch to uvx-stdio mode or select from the 23 live Apify MCPs.");
     }
 
     return rootObj;

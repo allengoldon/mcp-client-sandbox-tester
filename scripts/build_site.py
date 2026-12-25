@@ -86,7 +86,7 @@ def render_ctas_section(cfg: dict[str, Any]) -> str:
         + "\n".join(cards)
         + "\n    </div>\n"
         + '    <div class="card">\n'
-        + '      <h3 class="pane-title">All 9 Live Gumroad Production Kits &amp; Chrome Pro Tools</h3>\n'
+        + '      <h3 class="pane-title">All 13 Live Gumroad Production Kits &amp; Chrome Pro Tools</h3>\n'
         + '      <p class="muted-small">One-time ownership with $0 monthly SaaS fees: '
         + " · ".join(gumroad_links)
         + "</p>\n    </div>\n  </section>"
@@ -106,7 +106,7 @@ def render_sister_sites_section(sisters: list[dict[str, Any]]) -> str:
         )
     return (
         '  <section aria-label="DevPulse Zero-Upload Web Suites">\n'
-        '    <h2 class="section-heading">14 Sister Free Zero-Upload Browser Suites by DevPulse Labs (15 Live Sites Total)</h2>\n'
+        '    <h2 class="section-heading">15 Sister Free Zero-Upload Browser Suites by DevPulse Labs (16 Live Sites Total)</h2>\n'
         '    <div class="grid-3">\n'
         + "\n".join(cards)
         + "\n    </div>\n  </section>"
@@ -150,9 +150,9 @@ def render_mcp_reference_table(mcps: list[dict[str, Any]]) -> str:
             <td>{endpoints_html}</td>
           </tr>"""
         )
-    return f"""  <section class="card" aria-label="18 Live Apify Hosted MCP Servers and 22 uvx Commands">
-    <h2 class="pane-title">All 18 Live Apify Hosted MCP Servers &amp; 22 Zero-Clone <code>uvx</code> Commands</h2>
-    <p class="muted-small">Connect any of the <strong>18 live Apify Hosted MCP servers</strong> via Streamable HTTP (<code>https://mcp.apify.com/?actors=devpulse_labs/...</code>) or run all <strong>22 <code>v0.1.0</code> MCP servers</strong> locally with zero cloning via <code>uvx --from git+https://github.com/allengoldon/...</code>.</p>
+    return f"""  <section class="card" aria-label="23 Live Apify Hosted MCP Servers and 24 uvx Commands">
+    <h2 class="pane-title">All 23 Live Apify Hosted MCP Servers &amp; 24 Zero-Clone <code>uvx</code> Commands</h2>
+    <p class="muted-small">Connect any of the <strong>23 live Apify Hosted MCP servers</strong> via Streamable HTTP (<code>https://mcp.apify.com/?actors=devpulse_labs/...</code>) or run all <strong>24 <code>v0.1.0</code> MCP servers</strong> locally with zero cloning via <code>uvx --from git+https://github.com/allengoldon/...</code>.</p>
     <div class="table-wrap">
       <table class="data-table">
         <thead>
@@ -238,10 +238,10 @@ def render_shell(
         <a href="{html.escape(home_href)}"{active_cls([])}>Sandbox Home</a>
         <a href="{html.escape(rpc_href)}"{active_cls(["tools", "json-rpc-builder"])}>JSON-RPC Builder</a>
         <a href="{html.escape(cfg_href)}"{active_cls(["tools", "endpoint-config-generator"])}>Endpoint Configs</a>
-        <a href="{html.escape(launcher_href)}"{active_cls(["tools", "apify-mcp-launcher"])}>18 Live Apify MCPs</a>
+        <a href="{html.escape(launcher_href)}"{active_cls(["tools", "apify-mcp-launcher"])}>23 Live Apify MCPs</a>
         <a href="{html.escape(about_href)}"{active_cls(["about"])}>Protocol Guide</a>
         <a href="{html.escape(privacy_href)}"{active_cls(["privacy"])}>Privacy</a>
-        <a href="{html.escape(contact_href)}"{active_cls(["contact"])}>Kits &amp; 15 Sites</a>
+        <a href="{html.escape(contact_href)}"{active_cls(["contact"])}>Kits &amp; 16 Sites</a>
         <button type="button" id="sandbox-theme-toggle" class="btn btn-sm" aria-label="Toggle color theme">Dark Mode</button>
       </nav>
     </div>
@@ -255,6 +255,7 @@ def render_shell(
       <p class="dp-wl-desc">Inspect real printable executive compliance reports generated directly from DevPulse MCP snapshots, or install our free GitHub Marketplace PR Gate Action.</p>
       <div class="dp-wl-actions">
         <a class="dp-wl-btn dp-wl-btn-primary" href="https://allengoldon.github.io/previews/devsecops-compliance-dossier.html" target="_blank" rel="noopener noreferrer">Preview Live DevSecOps Dossier</a>
+        <a class="dp-wl-btn" href="https://allengoldon.github.io/guides/mcp-server-ssrf-dns-pinning-production-guide.html" target="_blank" rel="noopener noreferrer">MCP SSRF &amp; DNS Pinning Playbook</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/mcp-production-starter-kit" target="_blank" rel="noopener noreferrer">MCP Production Starter Kit ($29 / $49)</a>
         <a class="dp-wl-btn" href="https://github.com/marketplace/actions/devpulse-ai-ready-pr-gate" target="_blank" rel="noopener noreferrer">GitHub Marketplace PR Gate (Free)</a>
         <a class="dp-wl-btn" href="https://havsoul.gumroad.com/l/devpulse-all-access-bundle" target="_blank" rel="noopener noreferrer">All-Access Bundle ($99 / $149)</a>
@@ -271,7 +272,7 @@ def render_shell(
         <a href="{html.escape(home_href)}">Home</a>
         <a href="{html.escape(about_href)}">Protocol Guide</a>
         <a href="{html.escape(privacy_href)}">Privacy</a>
-        <a href="{html.escape(contact_href)}">Kits &amp; 15 Sites</a>
+        <a href="{html.escape(contact_href)}">Kits &amp; 16 Sites</a>
         <a href="{root_rel}llms.txt">llms.txt</a>
         <a href="{root_rel}sitemap.xml">sitemap.xml</a>
       </div>
@@ -299,9 +300,9 @@ def build_home_body(cfg: dict[str, Any]) -> str:
         )
 
     return f"""  <section class="hero">
-    <span class="badge badge-accent">Site 15 · 18 Live Apify Hosted MCPs · 22 uvx Servers</span>
+    <span class="badge badge-accent">Site 15 · 23 Live Apify Hosted MCPs · 24 uvx Servers</span>
     <h1>Interactive MCP JSON-RPC 2.0 Request Builder, Endpoint Generator &amp; Apify Launcher</h1>
-    <p>Build copy-paste <code>initialize</code>, <code>tools/list</code>, and <code>tools/call</code> JSON-RPC 2.0 payloads, Streamable HTTP <code>curl</code> commands, and <code>.vscode/mcp.json</code> / Claude / Cursor / Windsurf configs across all <strong>18 live Apify Hosted MCP servers</strong> (including newly live OpenFDA, SEC EDGAR, Website Tech Stack, GitHub Adoption &amp; LLM Pricing) and all <strong>22 zero-clone <code>uvx</code> commands</strong>.</p>
+    <p>Build copy-paste <code>initialize</code>, <code>tools/list</code>, and <code>tools/call</code> JSON-RPC 2.0 payloads, Streamable HTTP <code>curl</code> commands, and <code>.vscode/mcp.json</code> / Claude / Cursor / Windsurf configs across all <strong>23 live Apify Hosted MCP servers</strong> (including Container Image OSV/Docker Hub, RDAP/ASN KYB, CISA KEV, SEC EDGAR &amp; LLM Pricing) and all <strong>24 zero-clone <code>uvx</code> commands</strong>.</p>
     <div class="privacy-banner">
       <span><strong>Zero-Upload Architectural Guarantee:</strong> Strict <code>default-src 'none'; connect-src 'none'</code> CSP with zero external CDNs, zero telemetry, and zero <code>innerHTML</code>.</span>
       <a href="privacy/" class="btn btn-sm">Inspect Privacy &amp; CSP</a>
@@ -312,7 +313,7 @@ def build_home_body(cfg: dict[str, Any]) -> str:
     <div class="suite-tabs" role="tablist">
       <button type="button" class="suite-tab active" role="tab" aria-selected="true" data-sandbox-tab="rpc">1. JSON-RPC 2.0 &amp; curl Builder</button>
       <button type="button" class="suite-tab" role="tab" aria-selected="false" data-sandbox-tab="configs">2. Multi-Client Configs (.vscode / Claude / Cursor / Windsurf)</button>
-      <button type="button" class="suite-tab" role="tab" aria-selected="false" data-sandbox-tab="launcher">3. 18 Live Apify MCPs &amp; 22 uvx Launcher</button>
+      <button type="button" class="suite-tab" role="tab" aria-selected="false" data-sandbox-tab="launcher">3. 23 Live Apify MCPs &amp; 24 uvx Launcher</button>
     </div>
     <div id="sandbox-hub-mount"></div>
   </section>
@@ -437,8 +438,8 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, Any]]:
 {ctas_html}"""
 
     contact_body = f"""  <section class="hero">
-    <h1>DevPulse Production Kits, 9 Live Gumroad Products &amp; 15 Live Sites</h1>
-    <p>Explore all 9 live Gumroad B2B kits &amp; Chrome Pro tools, 18 live Apify Hosted MCPs, our <code>devpulse-ai-ready-pr-gate</code> GitHub Action, and 14 sister zero-upload web suites.</p>
+    <h1>DevPulse Production Kits, 13 Live Gumroad Products &amp; 16 Live Sites</h1>
+    <p>Explore all 13 live Gumroad B2B kits &amp; Chrome Pro tools, 23 live Apify Hosted MCPs, our <code>devpulse-ai-ready-pr-gate</code> GitHub Action, and 15 sister zero-upload web suites.</p>
   </section>
 {ctas_html}
 {sisters_html}"""
@@ -455,8 +456,8 @@ def build_info_pages(cfg: dict[str, Any]) -> dict[str, dict[str, Any]]:
             "body": about_body,
         },
         "contact": {
-            "title": f"9 Live Gumroad Kits, PR Gate Action & 15 Live Suites — {site['name']}",
-            "description": "Official DevPulse Labs Gumroad kits (#9 All-Access Bundle, #13 n8n Compliance Pack, #3 MCP Starter Kit), PR Gate GitHub Action, and 14 sister suites.",
+            "title": f"13 Live Gumroad Kits, PR Gate Action & 16 Live Suites — {site['name']}",
+            "description": "Official DevPulse Labs Gumroad kits (#9 All-Access Bundle, #13 n8n Compliance Pack, #3 MCP Starter Kit), PR Gate GitHub Action, and 15 sister suites.",
             "body": contact_body,
         },
     }
@@ -471,28 +472,32 @@ def build_llms_txt(cfg: dict[str, Any]) -> str:
         f"> {site['tagline']}",
         "",
         "## Core Interactive Tools (100% Client-Side, CSP connect-src 'none')",
-        f"- [Sandbox Home]({base_url}/): Interactive JSON-RPC 2.0 builder, multi-client config generator, and 18 live Apify MCP + 22 uvx launcher.",
+        f"- [Sandbox Home]({base_url}/): Interactive JSON-RPC 2.0 builder, multi-client config generator, and 23 live Apify MCP + 24 uvx launcher.",
     ]
     for t in cfg["tools"]:
         lines.append(f"- [{t['title']}]({base_url}/tools/{t['slug']}/): {t['summary']}")
     lines.extend([
         f"- [Protocol & Client Guide]({base_url}/about/): VS Code, Claude Desktop, Cursor, Windsurf & Cline schemas.",
         f"- [Zero-Upload Privacy & CSP]({base_url}/privacy/): Strict default-src 'none'; connect-src 'none' guarantee.",
-        f"- [Production Kits & 15 Live Sites]({base_url}/contact/): All 9 live Gumroad packs, PR Gate GitHub Action, and 14 sister suites.",
+        f"- [Production Kits & 16 Live Sites]({base_url}/contact/): All 13 live Gumroad packs, PR Gate GitHub Action, and 15 sister suites.",
         "",
-        "## 18 Live Apify Hosted MCP Servers + 4 uvx-Only Releases (22 Total)",
+        "## 23 Live Apify Hosted MCP Servers + 1 uvx-Only Release (24 Total)",
     ])
     for m in cfg["mcp_servers"]:
         sid = m["id"]
-        status = "LIVE ON APIFY" if m["apify_live"] else "UVX STDIO READY"
-        lines.append(
-            f"- #{m['num']} {m['name']} [{status}]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/{sid}` | `uvx --from git+https://github.com/allengoldon/{sid} {m['bin']} --mcp`"
-        )
-    lines.extend(["", "## 9 Live Gumroad Products & GitHub Action"])
+        if m["apify_live"]:
+            lines.append(
+                f"- #{m['num']} {m['name']} [LIVE ON APIFY]: Hosted `https://mcp.apify.com/?actors=devpulse_labs/{sid}` | `uvx --from git+https://github.com/allengoldon/{sid} {m['bin']} --mcp`"
+            )
+        else:
+            lines.append(
+                f"- #{m['num']} {m['name']} [UVX STDIO ONLY — Apify Store rollout pending]: Local `uvx --from git+https://github.com/allengoldon/{sid} {m['bin']} --mcp`"
+            )
+    lines.extend(["", "## 13 Live Gumroad Products & GitHub Action"])
     for p in cfg["live_gumroad_products"]:
         lines.append(f"- #{p['num']} [{p['name']}]({p['url']}) ({p['price']} · {p['status']})")
     lines.append("- [DevPulse AI-Ready PR Gate (GitHub Action)](https://github.com/allengoldon/devpulse-ai-ready-pr-gate)")
-    lines.extend(["", "## 14 Sister Zero-Upload Web Suites (15 Live Sites Total)"])
+    lines.extend(["", "## 15 Sister Zero-Upload Web Suites (16 Live Sites Total)"])
     for s in cfg["sister_sites"]:
         lines.append(f"- [{s['name']}]({s['url']}): {s['summary']}")
     return "\n".join(lines) + "\n"
@@ -594,8 +599,8 @@ def build_site(project_root: Path = PROJECT_ROOT) -> dict[str, Any]:
             cfg=cfg,
             current_parts=[],
             body_attr="hub",
-            title=f"{site['name']} — JSON-RPC 2.0 Builder & 18 Live Apify MCP Launcher",
-            description="Zero-upload interactive MCP JSON-RPC 2.0 request builder, Streamable HTTP curl & IDE config generator, and 18 live Apify Hosted MCP + 22 uvx launcher.",
+            title=f"{site['name']} — JSON-RPC 2.0 Builder & 23 Live Apify MCP Launcher",
+            description="Zero-upload interactive MCP JSON-RPC 2.0 request builder, Streamable HTTP curl & IDE config generator, and 23 live Apify Hosted MCP + 24 uvx launcher.",
             canonical_url=home_canonical,
             json_ld_blocks=home_ld,
             body_html=build_home_body(cfg),
